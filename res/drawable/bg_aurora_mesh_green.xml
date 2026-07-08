@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="1080dp"
+    android:height="1920dp"
+    android:viewportWidth="1080"
+    android:viewportHeight="1920">
+
+    <!-- Base very dark background -->
+    <path
+        android:fillColor="#050B08"
+        android:pathData="M0,0 h1080 v1920 h-1080 z" />
+
+    <!-- Huge glowing green orb at top left -->
+    <path
+        android:pathData="M0,0 h1080 v1920 h-1080 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="200"
+                android:centerY="200"
+                android:gradientRadius="900">
+                <item android:offset="0.0" android:color="#4D10B981" />
+                <item android:offset="1.0" android:color="#0010B981" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Huge glowing deep green orb at center right -->
+    <path
+        android:pathData="M0,0 h1080 v1920 h-1080 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="900"
+                android:centerY="800"
+                android:gradientRadius="1100">
+                <item android:offset="0.0" android:color="#4D059669" />
+                <item android:offset="1.0" android:color="#00059669" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Huge glowing mint/teal orb at bottom left -->
+    <path
+        android:pathData="M0,0 h1080 v1920 h-1080 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="100"
+                android:centerY="1600"
+                android:gradientRadius="1000">
+                <item android:offset="0.0" android:color="#4D14B8A6" />
+                <item android:offset="1.0" android:color="#0014B8A6" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    
+    <!-- Dark emerald orb at bottom right -->
+    <path
+        android:pathData="M0,0 h1080 v1920 h-1080 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="1000"
+                android:centerY="1800"
+                android:gradientRadius="800">
+                <item android:offset="0.0" android:color="#33047857" />
+                <item android:offset="1.0" android:color="#00047857" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+</vector>
