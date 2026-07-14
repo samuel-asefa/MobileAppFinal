@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Left hemisphere -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M12,18 C9,18 7,16.5 7,14 C7,13 7.8,12 8.5,11.5 C7.5,10.5 7.5,8.5 9,7.5 C8.5,5.5 10.5,4 12,5" />
+    <!-- Right hemisphere -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M12,18 C15,18 17,16.5 17,14 C17,13 16.2,12 15.5,11.5 C16.5,10.5 16.5,8.5 15,7.5 C15.5,5.5 13.5,4 12,5" />
+    <!-- Center fissure -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M12,5 L12,19" />
+</vector>
