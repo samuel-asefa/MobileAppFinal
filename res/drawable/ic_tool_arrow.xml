@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- North-East drawing pointing arrow -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M19,4h-6l2.29,2.29L4.41,17.17l1.42,1.42L16.71,7.71L19,10V4z" />
+</vector>
