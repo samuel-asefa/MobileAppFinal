@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#1F1A24"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Choose Profile Icon"
+        android:textColor="@color/text_main"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:letterSpacing="-0.01"
+        android:layout_marginBottom="6dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select a personalized avatar representation"
+        android:textColor="@color/text_muted"
+        android:textSize="13sp"
+        android:layout_marginBottom="24dp"
+        android:gravity="center" />
+
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:alignmentMode="alignMargins"
+        android:columnOrderPreserved="false"
+        android:useDefaultMargins="true">
+
+        <!-- 1. Initial -->
+        <FrameLayout
+            android:id="@+id/avatar_opt_initial"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/avatar_glowing_border"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless">
+            <TextView
+                android:id="@+id/avatar_opt_initial_text"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="A"
+                android:textColor="@color/white"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+        </FrameLayout>
+
+        <!-- 2. Cap -->
+        <FrameLayout
+            android:id="@+id/avatar_opt_cap"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/avatar_glowing_border"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_avatar_cap"
+                android:padding="14dp"
+                app:tint="@color/white" />
+        </FrameLayout>
+
+        <!-- 3. Book -->
+        <FrameLayout
+            android:id="@+id/avatar_opt_book"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/avatar_glowing_border"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_avatar_book"
+                android:padding="14dp"
+                app:tint="@color/white" />
+        </FrameLayout>
+
+        <!-- 4. Tech -->
+        <FrameLayout
+            android:id="@+id/avatar_opt_tech"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/avatar_glowing_border"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_avatar_tech"
+                android:padding="14dp"
+                app:tint="@color/white" />
+        </FrameLayout>
+
+        <!-- 5. Brain -->
+        <FrameLayout
+            android:id="@+id/avatar_opt_brain"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/avatar_glowing_border"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            android:layout_marginTop="8dp">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_avatar_brain"
+                android:padding="14dp"
+                app:tint="@color/white" />
+        </FrameLayout>
+
+        <!-- 6. Star -->
+        <FrameLayout
+            android:id="@+id/avatar_opt_star"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/avatar_glowing_border"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            android:layout_marginTop="8dp">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_avatar_star"
+                android:padding="14dp"
+                app:tint="@color/white" />
+        </FrameLayout>
+
+        <!-- 7. Rocket -->
+        <FrameLayout
+            android:id="@+id/avatar_opt_rocket"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/avatar_glowing_border"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            android:layout_marginTop="8dp">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_avatar_rocket"
+                android:padding="14dp"
+                app:tint="@color/white" />
+        </FrameLayout>
+
+        <!-- 8. Pencil -->
+        <FrameLayout
+            android:id="@+id/avatar_opt_pencil"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/avatar_glowing_border"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            android:layout_marginTop="8dp">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_avatar_pencil"
+                android:padding="14dp"
+                app:tint="@color/white" />
+        </FrameLayout>
+
+        <!-- 9. Globe -->
+        <FrameLayout
+            android:id="@+id/avatar_opt_globe"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/avatar_glowing_border"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            android:layout_marginTop="8dp">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_avatar_globe"
+                android:padding="14dp"
+                app:tint="@color/white" />
+        </FrameLayout>
+
+        <!-- 10. Trophy -->
+        <FrameLayout
+            android:id="@+id/avatar_opt_trophy"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/avatar_glowing_border"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            android:layout_marginTop="8dp">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_avatar_trophy"
+                android:padding="14dp"
+                app:tint="@color/white" />
+        </FrameLayout>
+
+        <!-- 11. Science -->
+        <FrameLayout
+            android:id="@+id/avatar_opt_science"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/avatar_glowing_border"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            android:layout_marginTop="8dp">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_avatar_science"
+                android:padding="14dp"
+                app:tint="@color/white" />
+        </FrameLayout>
+
+        <!-- 12. Idea -->
+        <FrameLayout
+            android:id="@+id/avatar_opt_idea"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/avatar_glowing_border"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            android:layout_marginTop="8dp">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_avatar_idea"
+                android:padding="14dp"
+                app:tint="@color/white" />
+        </FrameLayout>
+
+        <!-- 13. Heart -->
+        <FrameLayout
+            android:id="@+id/avatar_opt_heart"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/avatar_glowing_border"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            android:layout_marginTop="8dp">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_avatar_heart"
+                android:padding="14dp"
+                app:tint="@color/white" />
+        </FrameLayout>
+
+        <!-- 14. Music -->
+        <FrameLayout
+            android:id="@+id/avatar_opt_music"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/avatar_glowing_border"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            android:layout_marginTop="8dp">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_avatar_music"
+                android:padding="14dp"
+                app:tint="@color/white" />
+        </FrameLayout>
+
+    </GridLayout>
+
+</LinearLayout>
