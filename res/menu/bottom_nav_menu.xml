@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/nav_home"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_fyp"
+        android:icon="@drawable/nav_fyp"
+        android:title="For You" />
+    <item
+        android:id="@+id/nav_scan"
+        android:icon="@drawable/nav_scan"
+        android:title="Ask" />
+    <item
+        android:id="@+id/nav_help"
+        android:icon="@drawable/nav_help"
+        android:title="Help Board" />
+    <item
+        android:id="@+id/nav_friends"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Friends" />
+</menu>
