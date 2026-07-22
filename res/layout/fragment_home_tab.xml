@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/homeBackground"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        <!-- Top Profile Banner Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_profile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:cardBackgroundColor="@color/glass_white_10"
+            app:cardCornerRadius="28dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#33FFFFFF"
+            app:strokeWidth="1dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="24dp">
+
+                <!-- Avatar Circle Container -->
+                <FrameLayout
+                    android:id="@+id/profile_avatar"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:background="@drawable/avatar_glowing_border"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackgroundBorderless"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent">
+
+                    <!-- Initial Text -->
+                    <TextView
+                        android:id="@+id/avatar_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:textColor="@color/white"
+                        android:textSize="32sp"
+                        android:textStyle="bold"
+                        android:visibility="visible" />
+
+                    <!-- Custom Icon ImageView -->
+                    <ImageView
+                        android:id="@+id/avatar_icon"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="18dp"
+                        android:scaleType="fitCenter"
+                        app:tint="@color/white"
+                        android:visibility="gone" />
+
+                    <!-- Settings Gear Badge (bottom-right of avatar) -->
+                    <FrameLayout
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:layout_gravity="bottom|end"
+                        android:layout_margin="0dp"
+                        android:background="@drawable/avatar_placeholder_circle"
+                        android:elevation="4dp">
+                        <ImageView
+                            android:layout_width="12dp"
+                            android:layout_height="12dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_settings_small"
+                            android:alpha="0.9" />
+                    </FrameLayout>
+
+                </FrameLayout>
+
+                <!-- Username & Status -->
+                <TextView
+                    android:id="@+id/profile_name"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="20dp"
+                    android:text="Alex_Study"
+                    android:textColor="@color/text_main"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="-0.02"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/profile_avatar"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/profile_subtitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="4dp"
+                    android:text="Student &amp; Concept Explainer"
+                    android:textColor="@color/text_muted"
+                    android:textSize="14sp"
+                    android:letterSpacing="0.02"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/profile_avatar"
+                    app:layout_constraintTop_toBottomOf="@id/profile_name" />
+
+                <!-- Ratings/Tutor badge -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/bg_tag_glass"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="6dp"
+                    app:layout_constraintStart_toEndOf="@id/profile_avatar"
+                    app:layout_constraintTop_toBottomOf="@id/profile_subtitle">
+
+                    <TextView
+                        android:id="@+id/text_rating"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="4.9 ★"
+                        android:textColor="@color/warning"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <View
+                        android:layout_width="1dp"
+                        android:layout_height="12dp"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginEnd="8dp"
+                        android:background="@color/glass_white_20" />
+
+                    <TextView
+                        android:id="@+id/text_answers_count"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="12 Answers"
+                        android:textColor="@color/success"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Stats details Grid -->
+        <LinearLayout
+            android:id="@+id/layout_stats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal"
+            app:layout_constraintTop_toBottomOf="@id/card_profile"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <!-- Card 1 -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="10dp"
+                app:cardBackgroundColor="@color/glass_white_10"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp"
+                app:strokeColor="#33FFFFFF"
+                app:strokeWidth="1dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:paddingVertical="20dp"
+                    android:paddingHorizontal="16dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Questions Asked"
+                        android:textColor="@color/text_muted"
+                        android:textSize="13sp"
+                        android:letterSpacing="0.03" />
+                    <TextView
+                        android:id="@+id/stat_asked"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="4"
+                        android:textColor="?attr/colorPrimary"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="8dp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Card 2: Answers count -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="10dp"
+                app:cardBackgroundColor="@color/glass_white_10"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp"
+                app:strokeColor="#33FFFFFF"
+                app:strokeWidth="1dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:paddingVertical="20dp"
+                    android:paddingHorizontal="16dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Answers Given"
+                        android:textColor="@color/text_muted"
+                        android:textSize="13sp"
+                        android:letterSpacing="0.03" />
+                    <TextView
+                        android:id="@+id/stat_rating"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textColor="@color/success"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="8dp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+
+        <!-- ═══ Streak Card ═══ -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_streak"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:cardBackgroundColor="@color/glass_white_10"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#33FFFFFF"
+            app:strokeWidth="1dp"
+            app:layout_constraintTop_toBottomOf="@id/layout_stats"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Study Streak 🔥"
+                    android:textColor="@color/text_main"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/stat_streak"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="1 day"
+                    android:textColor="@color/warning"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ═══ My Questions Section ═══ -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_my_questions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:cardBackgroundColor="@color/glass_white_10"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#33FFFFFF"
+            app:strokeWidth="1dp"
+            app:layout_constraintTop_toBottomOf="@id/card_streak"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="My Questions"
+                    android:textColor="@color/text_main"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rv_my_questions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:nestedScrollingEnabled="false" />
+
+                <TextView
+                    android:id="@+id/text_no_my_questions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="You haven't posted any questions yet. Tap 'Ask' to get started!"
+                    android:textColor="@color/text_muted"
+                    android:textSize="14sp"
+                    android:gravity="center"
+                    android:padding="16dp"
+                    android:visibility="gone" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Interests update card -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_interests"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:cardBackgroundColor="@color/glass_white_10"
+            app:cardCornerRadius="28dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#33FFFFFF"
+            app:strokeWidth="1dp"
+            app:layout_constraintTop_toBottomOf="@id/card_my_questions"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Your Learning Interests"
+                    android:textColor="@color/text_main"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="-0.01" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Choose topics to customize your video feed recommendations."
+                    android:textColor="@color/text_muted"
+                    android:textSize="14sp"
+                    android:lineSpacingExtra="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="STEM Subjects:"
+                    android:textColor="@color/text_main"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:layout_marginBottom="8dp" />
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/profile_chip_group_stem"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:chipSpacingHorizontal="8dp"
+                    app:chipSpacingVertical="8dp"
+                    app:singleSelection="false">
+
+                    <com.google.android.material.chip.Chip android:id="@+id/pchip_physics" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Physics" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                    <com.google.android.material.chip.Chip android:id="@+id/pchip_math" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Math" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                    <com.google.android.material.chip.Chip android:id="@+id/pchip_cs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Computer Science" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                    <com.google.android.material.chip.Chip android:id="@+id/pchip_chemistry" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chemistry" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                    <com.google.android.material.chip.Chip android:id="@+id/pchip_biology" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Biology" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                    <com.google.android.material.chip.Chip android:id="@+id/pchip_calculus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Calculus" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                    <com.google.android.material.chip.Chip android:id="@+id/pchip_algebra" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Algebra" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                    <com.google.android.material.chip.Chip android:id="@+id/pchip_statistics" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Statistics" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                    <com.google.android.material.chip.Chip android:id="@+id/pchip_astronomy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Astronomy" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                </com.google.android.material.chip.ChipGroup>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Humanities &amp; Arts:"
+                    android:textColor="@color/text_main"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:layout_marginBottom="8dp" />
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/profile_chip_group_humanities"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:chipSpacingHorizontal="8dp"
+                    app:chipSpacingVertical="8dp"
+                    app:singleSelection="false">
+
+                    <com.google.android.material.chip.Chip android:id="@+id/pchip_literature" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Literature" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                    <com.google.android.material.chip.Chip android:id="@+id/pchip_history" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="History" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                    <com.google.android.material.chip.Chip android:id="@+id/pchip_economics" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Economics" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                    <com.google.android.material.chip.Chip android:id="@+id/pchip_art" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Art" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                    <com.google.android.material.chip.Chip android:id="@+id/pchip_music" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Music" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                    <com.google.android.material.chip.Chip android:id="@+id/pchip_geography" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Geography" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                </com.google.android.material.chip.ChipGroup>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_save_interests"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginTop="24dp"
+                    android:text="Update Preferences"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:backgroundTint="@null"
+                    android:background="@drawable/btn_premium_primary"
+                    app:cornerRadius="16dp" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Theme Customization card -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_theme"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:cardBackgroundColor="@color/glass_white_10"
+            app:cardCornerRadius="28dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#33FFFFFF"
+            app:strokeWidth="1dp"
+            app:layout_constraintTop_toBottomOf="@id/card_interests"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="App Theme"
+                    android:textColor="@color/text_main"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="-0.01" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Choose your favorite accent color to personalize your experience."
+                    android:textColor="@color/text_muted"
+                    android:textSize="14sp"
+                    android:lineSpacingExtra="4dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_horizontal"
+                    android:weightSum="5">
+
+                    <ImageView
+                        android:id="@+id/theme_color_blue"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1"
+                        android:src="@drawable/theme_color_dot"
+                        app:tint="@color/primary"
+                        android:padding="8dp"
+                        android:background="?attr/selectableItemBackgroundBorderless" />
+
+                    <ImageView
+                        android:id="@+id/theme_color_green"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1"
+                        android:src="@drawable/theme_color_dot"
+                        app:tint="@color/theme_green_primary"
+                        android:padding="8dp"
+                        android:background="?attr/selectableItemBackgroundBorderless" />
+
+                    <ImageView
+                        android:id="@+id/theme_color_yellow"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1"
+                        android:src="@drawable/theme_color_dot"
+                        app:tint="@color/theme_yellow_primary"
+                        android:padding="8dp"
+                        android:background="?attr/selectableItemBackgroundBorderless" />
+
+                    <ImageView
+                        android:id="@+id/theme_color_orange"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1"
+                        android:src="@drawable/theme_color_dot"
+                        app:tint="@color/theme_orange_primary"
+                        android:padding="8dp"
+                        android:background="?attr/selectableItemBackgroundBorderless" />
+
+                    <ImageView
+                        android:id="@+id/theme_color_red"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1"
+                        android:src="@drawable/theme_color_dot"
+                        app:tint="@color/theme_red_primary"
+                        android:padding="8dp"
+                        android:background="?attr/selectableItemBackgroundBorderless" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Sandbox Warning/Status Banner -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_banner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:cardBackgroundColor="#0DFFFFFF"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#33FFFFFF"
+            app:strokeWidth="1dp"
+            app:layout_constraintTop_toBottomOf="@id/card_theme"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+                <TextView
+                    android:id="@+id/banner_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Firebase Status: Local Mock Mode"
+                    android:textColor="@color/primary"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:letterSpacing="0.01" />
+                <TextView
+                    android:id="@+id/banner_desc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="All actions run in a simulated offline sandbox. Set USE_FIREBASE to true to connect to Google Cloud services."
+                    android:textColor="@color/text_muted"
+                    android:textSize="13sp"
+                    android:lineSpacingExtra="2dp"
+                    android:layout_marginTop="6dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Log Out Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_logout"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="40dp"
+            android:text="Sign Out"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/error"
+            app:cornerRadius="16dp"
+            app:layout_constraintTop_toBottomOf="@id/card_banner"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
