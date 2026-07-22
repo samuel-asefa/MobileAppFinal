@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="?attr/homeBackground">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="28dp">
+
+        <!-- Logo & Header -->
+        <TextView
+            android:id="@+id/logo_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="72dp"
+            android:text="Studently"
+            android:textColor="?attr/colorPrimary"
+            android:textSize="44sp"
+            android:textStyle="bold"
+            android:letterSpacing="-0.03"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/subtitle_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Learn by explaining, master by doing."
+            android:textColor="@color/text_muted"
+            android:textSize="15sp"
+            android:letterSpacing="0.01"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/logo_text" />
+
+        <!-- Input Card Container — Glassmorphic -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_inputs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="48dp"
+            app:cardBackgroundColor="#1AFFFFFF"
+            app:cardCornerRadius="28dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#33FFFFFF"
+            app:strokeWidth="1dp"
+            app:layout_constraintTop_toBottomOf="@id/subtitle_text"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="28dp">
+
+                <TextView
+                    android:id="@+id/form_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Welcome Back"
+                    android:textColor="@color/text_main"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="-0.01"
+                    android:layout_marginBottom="28dp" />
+
+                <!-- Username (Hidden in Login Mode) -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/input_layout_username"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:visibility="gone"
+                    android:textColorHint="@color/text_muted"
+                    app:hintTextColor="?attr/colorPrimary"
+                    app:boxStrokeColor="?attr/colorPrimary"
+                    app:boxBackgroundColor="@android:color/transparent"
+                    app:boxCornerRadiusTopStart="14dp"
+                    app:boxCornerRadiusTopEnd="14dp"
+                    app:boxCornerRadiusBottomStart="14dp"
+                    app:boxCornerRadiusBottomEnd="14dp"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/input_username"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Username"
+                        android:inputType="textPersonName"
+                        android:textColor="@color/text_main" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Email Input -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/input_layout_email"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:textColorHint="@color/text_muted"
+                    app:hintTextColor="?attr/colorPrimary"
+                    app:boxStrokeColor="?attr/colorPrimary"
+                    app:boxBackgroundColor="@android:color/transparent"
+                    app:boxCornerRadiusTopStart="14dp"
+                    app:boxCornerRadiusTopEnd="14dp"
+                    app:boxCornerRadiusBottomStart="14dp"
+                    app:boxCornerRadiusBottomEnd="14dp"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/input_email"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Email or Student ID"
+                        android:inputType="textEmailAddress"
+                        android:textColor="@color/text_main" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Password Input -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/input_layout_password"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:textColorHint="@color/text_muted"
+                    app:hintTextColor="?attr/colorPrimary"
+                    app:boxStrokeColor="?attr/colorPrimary"
+                    app:boxBackgroundColor="@android:color/transparent"
+                    app:boxCornerRadiusTopStart="14dp"
+                    app:boxCornerRadiusTopEnd="14dp"
+                    app:boxCornerRadiusBottomStart="14dp"
+                    app:boxCornerRadiusBottomEnd="14dp"
+                    app:passwordToggleEnabled="true"
+                    app:passwordToggleTint="@color/text_muted"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/input_password"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Password"
+                        android:inputType="textPassword"
+                        android:textColor="@color/text_main" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Interests Selection (Hidden in Login Mode) -->
+                <LinearLayout
+                    android:id="@+id/layout_interests"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="STEM Subjects:"
+                        android:textColor="@color/text_main"
+                        android:textStyle="bold"
+                        android:textSize="15sp"
+                        android:layout_marginBottom="8dp" />
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/chip_group_stem"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp"
+                        app:singleSelection="false">
+
+                        <com.google.android.material.chip.Chip android:id="@+id/chip_physics" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Physics" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                        <com.google.android.material.chip.Chip android:id="@+id/chip_math" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Math" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                        <com.google.android.material.chip.Chip android:id="@+id/chip_cs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Computer Science" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                        <com.google.android.material.chip.Chip android:id="@+id/chip_chemistry" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chemistry" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                        <com.google.android.material.chip.Chip android:id="@+id/chip_biology" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Biology" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                        <com.google.android.material.chip.Chip android:id="@+id/chip_calculus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Calculus" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                        <com.google.android.material.chip.Chip android:id="@+id/chip_algebra" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Algebra" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                        <com.google.android.material.chip.Chip android:id="@+id/chip_statistics" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Statistics" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                        <com.google.android.material.chip.Chip android:id="@+id/chip_astronomy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Astronomy" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                    </com.google.android.material.chip.ChipGroup>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Humanities &amp; Arts:"
+                        android:textColor="@color/text_main"
+                        android:textStyle="bold"
+                        android:textSize="15sp"
+                        android:layout_marginBottom="8dp" />
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/chip_group_humanities"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:singleSelection="false">
+
+                        <com.google.android.material.chip.Chip android:id="@+id/chip_literature" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Literature" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                        <com.google.android.material.chip.Chip android:id="@+id/chip_history" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="History" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                        <com.google.android.material.chip.Chip android:id="@+id/chip_economics" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Economics" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                        <com.google.android.material.chip.Chip android:id="@+id/chip_art" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Art" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                        <com.google.android.material.chip.Chip android:id="@+id/chip_music" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Music" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                        <com.google.android.material.chip.Chip android:id="@+id/chip_geography" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Geography" android:checkable="true" app:chipBackgroundColor="@color/chip_premium_bg" android:textColor="@color/chip_premium_text" app:chipCornerRadius="12dp" app:chipStrokeWidth="0dp" />
+                    </com.google.android.material.chip.ChipGroup>
+                </LinearLayout>
+
+                <!-- Submit Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_action"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="Login"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:backgroundTint="@null"
+                    android:background="@drawable/btn_premium_primary"
+                    app:cornerRadius="16dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Loading Indicator -->
+        <ProgressBar
+            android:id="@+id/progress_loading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:visibility="gone"
+            android:indeterminateTint="?attr/colorPrimary"
+            app:layout_constraintTop_toBottomOf="@id/card_inputs"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Toggle Mode Link -->
+        <TextView
+            android:id="@+id/text_toggle_mode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Don't have an account? Sign Up"
+            android:textColor="?attr/colorPrimary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/card_inputs"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
