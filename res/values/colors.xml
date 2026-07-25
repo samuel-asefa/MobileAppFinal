@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Premium Dark Theme Palette -->
+    <color name="bg_dark">#0A0F1E</color>
+    <color name="card_dark">#0F1D3A</color>
+    <color name="card_dark_secondary">#1E3A5F</color>
+
+    <color name="primary">#2563EB</color>
+    <color name="primary_variant">#1D4ED8</color>
+    <color name="secondary">#0EA5E9</color>
+
+    <color name="theme_green_primary">#10B981</color>
+    <color name="theme_green_variant">#059669</color>
+    
+    <color name="theme_yellow_primary">#EAB308</color>
+    <color name="theme_yellow_variant">#CA8A04</color>
+    
+    <color name="theme_orange_primary">#F97316</color>
+    <color name="theme_orange_variant">#EA580C</color>
+    
+    <color name="theme_red_primary">#EF4444</color>
+    <color name="theme_red_variant">#DC2626</color>
+
+    <color name="text_main">#F0F6FF</color>
+    <color name="text_muted">#7BA3CC</color>
+    <color name="text_secondary">#94A3B8</color>
+
+    <color name="primary_light">#DBEAFE</color>
+    <color name="border_color">#33FFFFFF</color>
+
+    <color name="success">#10B981</color>
+    <color name="error">#EF4444</color>
+    <color name="warning">#F59E0B</color>
+
+    <!-- Semi-transparent overlay colors for Glassmorphism -->
+    <color name="glass_white_10">#1AFFFFFF</color>
+    <color name="glass_white_20">#33FFFFFF</color>
+
+    <!-- Drawing Palette Colors -->
+    <color name="palette_red">#EF4444</color>
+    <color name="palette_orange">#F97316</color>
+    <color name="palette_yellow">#F59E0B</color>
+    <color name="palette_lime">#84CC16</color>
+    <color name="palette_green">#10B981</color>
+    <color name="palette_teal">#0EA5E9</color>
+    <color name="palette_cyan">#06B6D4</color>
+    <color name="palette_blue">#2563EB</color>
+    <color name="palette_indigo">#4F46E5</color>
+    <color name="palette_purple">#8B5CF6</color>
+    <color name="palette_magenta">#D946EF</color>
+    <color name="palette_pink">#EC4899</color>
+    <color name="palette_white">#FFFFFF</color>
+    <color name="palette_gray">#94A3B8</color>
+
+</resources>
