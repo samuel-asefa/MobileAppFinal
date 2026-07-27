@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Night/Dark Base Theme — forces dark colorSurface so text fields are always visible -->
+    <style name="Base.Theme.Studently" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_variant</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <!-- Force dark surface everywhere — fixes white-on-white TextInputLayout bug -->
+        <item name="colorSurface">@color/card_dark</item>
+        <item name="colorOnSurface">@color/text_main</item>
+        <item name="android:colorBackground">@color/bg_dark</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="homeBackground">@drawable/bg_aurora_mesh_blue</item>
+        <item name="themeAccentSoft">#1A2563EB</item>
+        <item name="colorSecondaryContainer">?attr/themeAccentSoft</item>
+    </style>
+
+    <style name="Theme.Studently" parent="Base.Theme.Studently" />
+
+    <style name="Theme.Studently.Green" parent="Base.Theme.Studently">
+        <item name="colorPrimary">@color/theme_green_primary</item>
+        <item name="colorPrimaryDark">@color/theme_green_variant</item>
+        <item name="homeBackground">@drawable/bg_aurora_mesh_green</item>
+        <item name="themeAccentSoft">#1A10B981</item>
+    </style>
+
+    <style name="Theme.Studently.Yellow" parent="Base.Theme.Studently">
+        <item name="colorPrimary">@color/theme_yellow_primary</item>
+        <item name="colorPrimaryDark">@color/theme_yellow_variant</item>
+        <item name="homeBackground">@drawable/bg_aurora_mesh_yellow</item>
+        <item name="themeAccentSoft">#1AEAB308</item>
+    </style>
+
+    <style name="Theme.Studently.Orange" parent="Base.Theme.Studently">
+        <item name="colorPrimary">@color/theme_orange_primary</item>
+        <item name="colorPrimaryDark">@color/theme_orange_variant</item>
+        <item name="homeBackground">@drawable/bg_aurora_mesh_orange</item>
+        <item name="themeAccentSoft">#1AF97316</item>
+    </style>
+
+    <style name="Theme.Studently.Red" parent="Base.Theme.Studently">
+        <item name="colorPrimary">@color/theme_red_primary</item>
+        <item name="colorPrimaryDark">@color/theme_red_variant</item>
+        <item name="homeBackground">@drawable/bg_aurora_mesh_red</item>
+        <item name="themeAccentSoft">#1AEF4444</item>
+    </style>
+</resources>
